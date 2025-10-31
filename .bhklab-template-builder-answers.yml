@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier
+_commit: v0.14.1
+_src_path: gh:bhklab/bhklab-project-template
+author_email: bhklab.kaitlynkobayashi@gmail.com
+author_full_name: Kaitlyn Kobayashi
+github_username: kaitlyn-kobayashi
+has_additional_authors: false
+project_description: Radiomic Influencers investigates the effects of various acquisition
+    and reconstruction variables on radiomic/imaging features and the associated downstream
+    analyses
+project_name: Radiomic Influencers
+project_slug: rad-influencers
+publish_to_github: true
+python_version: '3.12'
+repo_location: bhklab
